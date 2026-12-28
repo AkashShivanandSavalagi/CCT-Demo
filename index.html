@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>St. Jude Cloud Medical Center — Healthcare EHR &amp; PHR Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Public Contact & Emergency Strip (Public Homepage Only) -->
+  <div id="emergencyStrip" class="emergency-strip">
+    <div class="emergency-inner">
+      <div><span class="emergency-tag">24&times;7</span><strong>Emergency &amp; Trauma:</strong> <span class="mono">+91 80 4800 1080</span> &nbsp;|&nbsp; Seamless External Hospital Record Import Available</div>
+      <div>140 Residency Road, Bengaluru &nbsp;&middot;&nbsp; <span class="mono">care@stjudecloud.org</span></div>
+    </div>
+  </div>
+
+  <!-- Brand Navbar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="#/" class="brand" id="brandLink" aria-label="St. Jude Cloud Medical Center Home">
+        <svg class="brand-logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#0E7490"/>
+          <path d="M12.2 27.5C9.3 27.5 7.2 25.4 7.2 22.8C7.2 20.5 8.9 18.6 11.2 18.2C12 14.3 15.5 11.5 19.7 11.5C24.3 11.5 28 14.8 28.5 19.2C31 19.6 32.8 21.5 32.8 23.9C32.8 26 30.8 27.5 28.4 27.5H12.2Z" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-width="2"/>
+          <path d="M20 16.5V24.5M16 20.5H24" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <strong>St. Jude Cloud</strong>
+          <small>MEDICAL CENTER &middot; EHR</small>
+        </span>
+      </a>
+
+      <nav id="navLinks" class="nav-links" aria-label="Primary navigation"></nav>
+      <div id="navRight" class="nav-right"></div>
+    </div>
+  </header>
+
+  <!-- Live HTTP 429 Rate-Limit Banner -->
+  <div id="rateBanner" class="rate-banner hidden" role="alert" aria-live="assertive">
+    <div class="rate-banner-inner">
+      <div><strong>HTTP 429 Too Many Requests:</strong> Action blocked by rate limiter (<strong>3 requests / minute</strong>). Next request permitted in <strong id="rateCountdown" class="mono">60</strong>s.</div>
+      <span class="badge badge-err mono">QUOTA 0/3</span>
+    </div>
+  </div>
+
+  <!-- Main Dynamic Workspace -->
+  <main id="appRoot"></main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>St. Jude Cloud Medical Center &middot; Single-Hospital Cloud EHR &amp; External Record Import</span>
+      <span class="mono">Demo System &middot; Persistent Browser Storage</span>
+    </div>
+  </footer>
+
+  <!-- Reusable Modal -->
+  <div id="modalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal" id="modalBox">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" id="modalEyebrow">DETAILS</p>
+          <h2 id="modalTitle">Modal</h2>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm no-print" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toasts -->
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modular Classic Scripts -->
+  <script src="js/seed-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/security.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/arch-diagram.js"></script>
+  <script src="js/portal-public.js"></script>
+  <script src="js/portal-patient.js"></script>
+  <script src="js/portal-doctor.js"></script>
+  <script src="js/portal-admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
